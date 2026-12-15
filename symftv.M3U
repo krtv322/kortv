@@ -5,25 +5,25 @@
 
 
 #EXTINF:-1 group-title="🐉한국방송🦆" tvg-logo="https://kenpark76.github.io/logo/KBS1.png",KBS 1
-https://backup.760515.xyz/playlist/KBS1-playlist.m3u8
+https://tving-live-o2-xcdn.tving.com/o2/v1/01a0a8531d5c1eb80e791db1d96030/01a0a85320b41eb80e791db1d96033/vc1_stream3.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTc0MTQ0NDUsInBhdGgiOiIvbzIifQ.kQkXJVV-L3K_go5FoOqh-cNUwF04v3XdGE3Zc0_kn1w
 #EXTINF:-1 group-title="🐉한국방송🦆" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/KBS_2_logo.svg/512px-KBS_2_logo.svg.png",KBS 2
-https://backup.760515.xyz/playlist/KBS2-playlist.m3u8
+https://tving-live-o2-xcdn.tving.com/o2/v1/01a0a855bb341eb80e791db1d96034/01a0a855bea1153d78652fe2d08706/vc1_stream3.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTc0MTQ0NjgsInBhdGgiOiIvbzIifQ.aobKW5TdIpXnAreMbUuhjlhgmqMXOFW5iEKmt0tfzQM
 #EXTINF:-1 group-title="🐉한국방송🦆" tvg-logo="https://kenpark76.github.io/logo/SBS.png", SBS
 http://1.222.207.80:1935/live/cjbtv/chunklist_w38222235.m3u8
 #EXTINF:-1 group-title="🐉한국방송🦆" tvg-logo="https://kenpark76.github.io/logo/MBC.png",MBC
-https://backup.760515.xyz/playlist/MBC-playlist.m3u8
+https://tving-live-o2-tcdn.tving.com/v1/ssai/manifest/01a1e2a5712d153d78652f860f8247/af1a1b0027547ee728c919fef672201f/o2/v1/019b07fc4c12153d7865286682f0d3/019b07fca9701eb80e79295b4c7664/dmMxX3N0cmVhbTMubTN1OA==/vc1_stream3.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLXRjZG4udHZpbmcuY29tLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTc0MTQ0OTh9LCJJcEFkZHJlc3MiOnsiQVdTOlNvdXJjZUlwIjoiMC4wLjAuMC8wIn19fV19&Signature=mao9Lsz8QOqrYgfHD-GLv53DBcTOYiDcxe8j29l3F-jlYkLZ~oJe-i8Jz-qQStpk-NSNdjQdXxLFlnQGgRxldlxiHGK82YMwSvuiL9667dljEUYrkzIWMjuKvRiNlvy9sXXeYYL7ofiROskuDsv9g0nNvaujUl3PimQcQYNC0Lzn~NbCHGhZrNgnjuEFMFtth2GEvic1mgPjpqZUDYSCWNamvs-TfQ1494-nwN2gXMKljegxIAqvOFrWEQcbmJydcbxrPuyETWbrlm9-sgDTg3LAlJ3H-FsGaIjgvyHAdwVgyI1n25p8jjQdYlETN18~WHtAOZt38STldD9xO4q-HQ__&Key-Pair-Id=K3TMJVXKIOXYK3
 #EXTINF:-1 group-title="🐉한국방송🦆" tvg-logo="https://kenpark76.github.io/logo/MBN.png",mbn
 https://noh-slb-samsung-fastcdn.uplus.co.kr/mbn.stream/noll_index-v1-a1.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&castis.cid=mbn.stream
 #EXTINF:-1 tvg-id="TVChosun.kr" tvg-logo="https://i.imgur.com/62EwaCG.png" group-title="🐉한국방송🦆",TV Chosun
 http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8?checkedby:iptvcat.com
 #EXTINF:-1 group-title="🐉한국방송🦆" tvg-logo="https://kenpark76.github.io/logo/연합뉴스TV.png",연합뉴스
-https://backup.760515.xyz/playlist/%EC%97%B0%ED%95%A9%EB%89%B4%EC%8A%A4TV-playlist.m3u8
+https://tving-live-o2-ktcdn.tving.com/o2/v1/019dd8deb9f5153d7865157cdbfbd6/019dd8df3d75153d7865157cdbfbd9/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk3NDE0NTI3fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=S6Gk2VkxsmsSPubPfBoxvlk3nFNbhY-2oupOvF2jGr1WQs~SsO~Zq4sT~1alhXEXlqtjeUela-zDK-8LRfs9Qax1yItNqNPihgbDTY~u35YhnP~padTeejWv~KLeCskjVTuIrRvDqhdqzkrIn9LzDbWEKlnc5NPwG~-pXoLh8q3OmJRIQe9aaZJbKPFYSE8B8rT5jMWG1KKJ6fz3YdRpkFHuSHiMcHFhCDBNdtsrTbxlMrlDBCknU1DCB1vs8PpWcsEm1EpvM0zltjc5Mj0f85-fd8eWDrT4vYGOl-eDOCubqWCAUUaqSWKfzhlsW3UNRtaCPneu0AwWhAbckU2~bA__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
 #EXTINF:-1 group-title="🐉한국방송🦆", YTN
-https://backup.760515.xyz/playlist/YTN-playlist.m3u8
+https://tving-live-o2-xcdn.tving.com/o2/v1/019db80595b1153d7865047a0ccd/019db8091f9d153d7865047a0cd0/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTc0MTQ1NDcsInBhdGgiOiIvbzIifQ.ngajCvLuOXRD3oIdb-ioKeJMp14I1EvjamoH4AwRA0Q
 #EXTINF:-1 group-title="🐉한국방송🦆", 채널A
-https://backup.760515.xyz/playlist/%EC%B1%84%EB%84%90A-playlist.m3u8
+https://sogne-live.tving.com/v1/ssai/session/01a1e2a5712d153d78652f860f8247/o2/v1/019ed8854c2c1eb80e79cd7979dc2/019ed88d352d153d78653cb4bf7bdc/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTczMjg0OTYsInJlcyI6Ii92MS8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OC4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.vi_KmJYoilFaIJZC-NdM9_VC3w2Q4_-tw_wsdXujtb8&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=294222997&ads.program_code=P001789558&ads.channel_code=C01583&ads.asn=17853&ads.mcc=450&ads.mnc=06&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=274da794-209d-4d49-a8fa-a26fd033d2a8&ads.gid=TG_01a2791b-d480-7b2f-899d-764a09253eaa&pf=chrome_2.21.14_hlsjs&sgn.xr=768&sgn.vc=1%2C3&sgn.osn=windows&sgn.osv=10&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=158.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.14&ads.product_id=www.tving.com
 #EXTINF:-1 tvg-id="tvN" tvg-logo="https://iili.io/2UfQSCF.png" group-title="🐉한국방송🦆", tvN 
-https://backup.760515.xyz/playlist/tvN-playlist.m3u8
+https://tving-live-o2-xcdn.tving.com/o2/v1/019d66a3e87f153d786553381d0df/019d66a48657153d786553381d0e2/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTc0MTQ2ODUsInBhdGgiOiIvbzIifQ.4ixFEn7Fsd58khg5CHHu6l1zUmjrvnziV--Yb3gRBpY
 #EXTINF:-1 group-title="🐉한국방송🦆", jtbc
 https://noh-slb-samsung-fastcdn.uplus.co.kr/jtbc.stream/noll_index-v1-a1.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&castis.cid=jtbc.strea
 #EXTINF:-1 tvg-id="TVChosun2.kr" tvg-logo="https://i.imgur.com/Ev5JoBJ.png" group-title="🐉한국방송🦆",TV Chosun 2 (720p)
@@ -1583,33 +1583,50 @@ https://jmp2.uk/stvp-KRBC41000021C
 
 
 
-
-
-
-#EXTINF:-1 group-title="🐉한국드라마🦆" tvg-logo="https://static.olelive.com/upload/vod/20261205-1/3124dad81bc85a36e4684b15c1da4d75.jpg", 신의 구슬 제4화
+#EXTINF:-1 group-title="🐉한국드라마🦆" tvg-logo="https://static.olelive.com/upload/vod/20261109-1/2a1a48ef0aec77f328e27bf7e6196660.jpg", 유일무이 로맨스  제12화
 #EXTVLCOPT:http-referrer=https://www.olevod.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
-https://dubo.oulehdtv.tv/ts6/20261213/Ida2jvgr/mp4/Ida2jvgr.mp4/master.m3u8
+https://dubo.oulehdtv.tv/ts6/20261214/3sJYwczT/mp4/3sJYwczT.mp4/master.m3u8
 
-#EXTINF:-1 group-title="🐉한국드라마🦆" tvg-logo="https://static.olelive.com/upload/vod/20261024-1/ae1e25ab2ad97f5e087bda34cf41f7fa.jpg", 밑도 끝도 없이, 너다 제16화
+#EXTINF:-1 group-title="🐉한국드라마🦆" tvg-logo="https://static.olelive.com/upload/vod/20261109-1/2a1a48ef0aec77f328e27bf7e6196660.jpg", 유일무이 로맨스  제11화
 #EXTVLCOPT:http-referrer=https://www.olevod.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
-https://dubo.oulehdtv.tv/ts6/20261213/9rXx78cP/mp4/9rXx78cP.mp4/master.m3u8
+https://dubo.oulehdtv.tv/ts6/20261214/fAjeWHQB/mp4/fAjeWHQB.mp4/master.m3u8
 
-#EXTINF:-1 group-title="🐉한국드라마🦆" tvg-logo="https://static.olelive.com/upload/vod/20261114-1/6066d343b26f0d72f3e2f3bccff3bc4c.jpg", 문무 제10화
+#EXTINF:-1 group-title="🐉한국드라마🦆" tvg-logo="https://static.olelive.com/upload/vod/20261207-1/54c102e3e7b0f027f5fd4bab11b1dc74.jpg", 두번째 시그널 제4화
 #EXTVLCOPT:http-referrer=https://www.olevod.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
-https://dubo.oulehdtv.tv/ts6/20261213/OnpBSYoy/mp4/OnpBSYoy.mp4/master.m3u8
+https://dubo.oulehdtv.tv/ts6/20261214/UjUVsj6G/mp4/UjUVsj6G.mp4/master.m3u8
 
-#EXTINF:-1 group-title="🐉한국드라마🦆" tvg-logo="https://static.olelive.com/upload/vod/20261205-1/e7a3c775b1b039be776c32857a0791cd.jpg", 기프트 제4화
+#EXTINF:-1 group-title="🐉한국드라마🦆" tvg-logo="https://static.olelive.com/upload/vod/20261116-1/30ca78b069a24bc766bacb3ad39b1e8b.jpg", 크래시2 : 분노의 도로 제9화
 #EXTVLCOPT:http-referrer=https://www.olevod.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
-https://dubo.oulehdtv.tv/ts6/20261213/cSPOec71/mp4/cSPOec71.mp4/master.m3u8
+https://dubo.oulehdtv.tv/ts6/20261214/aJdGDbGF/mp4/aJdGDbGF.mp4/master.m3u8
 
-#EXTINF:-1 group-title="🐉한국드라마🦆" tvg-logo="https://programres.kbs.co.kr/t2026-0039/2026/7/10/1783648586550_653647.jpg", 사랑이 온다 제39화
+#EXTINF:-1 group-title="🐉한국드라마🦆" tvg-logo="https://static.olelive.com/upload/vod/20261123-1/d3a178e3cf11783dba055e0b5123776e.jpg", 대리수능 제8화
 #EXTVLCOPT:http-referrer=https://ckp.wiselife.blog/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
-https://bodaponi.b-cdn.net/%EC%82%AC%EB%9E%91%EC%9D%B4.%EC%98%A8%EB%8B%A4.S01E39.1080p.WAVVE.WEB-DL.AAC2.0.H.264-_wm.mp4
+https://dubo.oulehdtv.tv/ts6/20261214/Rzfw8HiY/mp4/Rzfw8HiY.mp4/master.m3u8
+
+#EXTINF:-1 group-title="🐉한국드라마🦆" tvg-logo="https://static.olelive.com/upload/vod/20261123-1/d3a178e3cf11783dba055e0b5123776e.jpg", 대리수능 제7화
+#EXTVLCOPT:http-referrer=https://ckp.wiselife.blog/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
+https://dubo.oulehdtv.tv/ts6/20261214/bCf9D5ds/mp4/bCf9D5ds.mp4/master.m3u8
+
+#EXTINF:-1 group-title="🐉한국드라마🦆" tvg-logo="https://images.khan.co.kr/article/r/700xX/2026/09/27/news-p.v1.20260927.2bdf3318dd6040f7a0e904516f8ae66d_P1.webp", 엄마가 미쳤어요 제55화
+#EXTVLCOPT:http-referrer=https://ckp.wiselife.blog/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
+https://bodaponi.b-cdn.net/%EC%97%84%EB%A7%88%EA%B0%80.%EB%AF%B8%EC%B3%A4%EC%96%B4%EC%9A%94.S01E55.261214.1080p.WAVVE.WEB-DL.AAC2.0.H.264-VTVT_wm.mp4
+
+#EXTINF:-1 group-title="🐉한국드라마🦆" tvg-logo="https://images.khan.co.kr/article/r/700xX/2026/07/30/news-p.v1.20260730.109e57e07b7142c18625e0e6a3dc7903_P1.webp", 욕망의 덫 제78화
+#EXTVLCOPT:http-referrer=https://ckp.wiselife.blog/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
+https://bodaponi.b-cdn.net/%EC%9A%95%EB%A7%9D%EC%9D%98.%EB%8D%AB.S01E78.261214.1080p.WAVVE.WEB-DL.AAC2.0.H.264-VTVT_wm.mp4
+
+#EXTINF:-1 group-title="🐉한국드라마🦆" tvg-logo="https://img.imbc.com/template/2026/06/cast_6825f604-f1c8-4325-af35-da5e71a3f92c.jpg", 가족관계증명서 제100화
+#EXTVLCOPT:http-referrer=https://ckp.wiselife.blog/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
+https://bodaponi.b-cdn.net/%EA%B0%80%EC%A1%B1%EA%B4%80%EA%B3%84%EC%A6%9D%EB%AA%85%EC%84%9C.S01E100.261214.1080p.WAVVE.WEB-DL.AAC2.0.H.264-VTVT_wm.mp4
 
 
 
@@ -1639,6 +1656,11 @@ https://dubo.oulehdtv.tv/ts6/20261207/GemmOfw7/mp4/GemmOfw7.mp4/master.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 https://dubo.oulehdtv.tv/ts6/20261207/l5jzDXTH/mp4/l5jzDXTH.mp4/master.m3u8
 
+#EXTINF:-1 group-title="🐉한국드라마🦆" tvg-logo="https://static.olelive.com/upload/vod/20261205-1/e7a3c775b1b039be776c32857a0791cd.jpg", 기프트 제4화
+#EXTVLCOPT:http-referrer=https://www.olevod.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
+https://dubo.oulehdtv.tv/ts6/20261213/cSPOec71/mp4/cSPOec71.mp4/master.m3u8
+
 #EXTINF:-1 group-title="🐉한국드라마🦆" tvg-logo="https://static.olelive.com/upload/vod/20261205-1/e7a3c775b1b039be776c32857a0791cd.jpg", 기프트 제3화
 #EXTVLCOPT:http-referrer=https://www.olevod.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
@@ -1653,6 +1675,11 @@ https://dubo.oulehdtv.tv/ts6/20261206/roGe9SWK/mp4/roGe9SWK.mp4/master.m3u8
 #EXTVLCOPT:http-referrer=https://www.olevod.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 https://dubo.oulehdtv.tv/ts6/20261205/LOkcQltQ/mp4/LOkcQltQ.mp4/master.m3u8
+
+#EXTINF:-1 group-title="🐉한국드라마🦆" tvg-logo="https://static.olelive.com/upload/vod/20261205-1/3124dad81bc85a36e4684b15c1da4d75.jpg", 신의 구슬 제4화
+#EXTVLCOPT:http-referrer=https://www.olevod.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
+https://dubo.oulehdtv.tv/ts6/20261213/Ida2jvgr/mp4/Ida2jvgr.mp4/master.m3u8
 
 #EXTINF:-1 group-title="🐉한국드라마🦆" tvg-logo="https://static.olelive.com/upload/vod/20261205-1/3124dad81bc85a36e4684b15c1da4d75.jpg", 신의 구슬 제3화
 #EXTVLCOPT:http-referrer=https://www.olevod.com/
@@ -1914,6 +1941,11 @@ https://dubo.oulehdtv.tv/ts6/20261118/BeUgMmGK/mp4/BeUgMmGK.mp4/master.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 https://dubo.oulehdtv.tv/ts6/20261116/zwcnJXsp/mp4/zwcnJXsp.mp4/master.m3u8
 
+#EXTINF:-1 group-title="🐉한국드라마🦆" tvg-logo="https://static.olelive.com/upload/vod/20261114-1/6066d343b26f0d72f3e2f3bccff3bc4c.jpg", 문무 제10화
+#EXTVLCOPT:http-referrer=https://www.olevod.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
+https://dubo.oulehdtv.tv/ts6/20261213/OnpBSYoy/mp4/OnpBSYoy.mp4/master.m3u8
+
 #EXTINF:-1 group-title="🐉한국드라마🦆" tvg-logo="https://static.olelive.com/upload/vod/20261114-1/6066d343b26f0d72f3e2f3bccff3bc4c.jpg", 문무 제9화
 #EXTVLCOPT:http-referrer=https://www.olevod.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
@@ -2128,6 +2160,11 @@ https://bodaponi.b-cdn.net/%EC%98%86%EC%9E%90%EB%A6%AC.%ED%94%84%EB%9E%80%EC%B2%
 #EXTVLCOPT:http-referrer=https://ckp.wiselife.blog/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 https://bodaponi.b-cdn.net/%EC%98%86%EC%9E%90%EB%A6%AC.%ED%94%84%EB%9E%80%EC%B2%B4%EC%8A%A4%EC%B9%B4.S01E01.261106.1080p.WAVVE.WEB-DL.AAC2.0.H.264-VTVT_wm.mp4
+
+#EXTINF:-1 group-title="🐉한국드라마🦆" tvg-logo="https://static.olelive.com/upload/vod/20261024-1/ae1e25ab2ad97f5e087bda34cf41f7fa.jpg", 밑도 끝도 없이, 너다 제16화
+#EXTVLCOPT:http-referrer=https://www.olevod.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
+https://dubo.oulehdtv.tv/ts6/20261213/9rXx78cP/mp4/9rXx78cP.mp4/master.m3u8
 
 #EXTINF:-1 group-title="🐉한국드라마🦆" tvg-logo="https://static.olelive.com/upload/vod/20261024-1/ae1e25ab2ad97f5e087bda34cf41f7fa.jpg", 밑도 끝도 없이, 너다 제15화
 #EXTVLCOPT:http-referrer=https://www.olevod.com/
@@ -2654,6 +2691,11 @@ https://bodaponi.b-cdn.net/%EC%97%84%EB%A7%88%EA%B0%80.%EB%AF%B8%EC%B3%A4%EC%96%
 #EXTVLCOPT:http-referrer=https://ckp.wiselife.blog/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
 https://bodaponi.b-cdn.net/%EC%97%84%EB%A7%88%EA%B0%80.%EB%AF%B8%EC%B3%A4%EC%96%B4%EC%9A%94.S01E01.260928.1080p.WAVVE.WEB-DL.AAC2.0.H.264-VTVT_wm.mp4
+
+#EXTINF:-1 group-title="🐉한국드라마🦆" tvg-logo="https://programres.kbs.co.kr/t2026-0039/2026/7/10/1783648586550_653647.jpg", 사랑이 온다 제39화
+#EXTVLCOPT:http-referrer=https://ckp.wiselife.blog/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
+https://bodaponi.b-cdn.net/%EC%82%AC%EB%9E%91%EC%9D%B4.%EC%98%A8%EB%8B%A4.S01E39.1080p.WAVVE.WEB-DL.AAC2.0.H.264-_wm.mp4
 
 #EXTINF:-1 group-title="🐉한국드라마🦆" tvg-logo="https://programres.kbs.co.kr/t2026-0039/2026/7/10/1783648586550_653647.jpg", 사랑이 온다 제38화
 #EXTVLCOPT:http-referrer=https://ckp.wiselife.blog/
@@ -3736,10 +3778,75 @@ https://bodaponi.b-cdn.net/%EA%B0%80%EC%A1%B1%EA%B4%80%EA%B3%84%EC%A6%9D%EB%AA%8
 
 
 
+#EXTINF:-1 group-title="🐉한국예능🦆" tvg-logo="https://img1.yna.co.kr/etc/inner/KR/2026/11/13/AKR20261113041500005_01_i_P4.jpg", 261214 어른 왕자
+#EXTVLCOPT:http-referrer=https://ckp.wiselife.blog/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
+https://bodaponi.b-cdn.net/%EC%96%B4%EB%A5%B8.%EC%99%95%EC%9E%90.S01E03.261214.1080p.TVING.WEB-DL.AAC2.0.H.264_wm.mp4
 
+#EXTINF:-1 group-title="🐉한국예능🦆" tvg-logo="https://images.khan.co.kr/article/r/700xX/2026/09/29/news-p.v1.20260929.61ef66f5ecd5497dbafd01efb55eaea9_P1.webp", 261214 계약결혼
+#EXTVLCOPT:http-referrer=https://ckp.wiselife.blog/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
+https://bodaponi.b-cdn.net/%EA%B3%84%EC%95%BD%EA%B2%B0%ED%98%BC_S01E12%20%20261214_wm.mp4
 
+#EXTINF:-1 group-title="🐉한국예능🦆" tvg-logo="https://images.khan.co.kr/article/r/700xX/2020/04/27/l_2020042602001232500247301.webp", 261214 생활의 달인
+#EXTVLCOPT:http-referrer=https://ckp.wiselife.blog/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
+https://bodaponi.b-cdn.net/%EC%83%9D%ED%99%9C%EC%9D%98%20%EB%8B%AC%EC%9D%B8_S05E47%20261214_wm.mp4
 
+#EXTINF:-1 group-title="🐉한국예능🦆" tvg-logo="https://images.khan.co.kr/article/r/700xX/2026/05/14/news-p.v1.20260514.2fe07643ca4d430086cb90481e7526b1_P1.webp", 261214 다큐멘터리 3일
+#EXTVLCOPT:http-referrer=https://ckp.wiselife.blog/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
+https://bodaponi.b-cdn.net/%EB%8B%A4%ED%81%90%EB%A9%98%ED%84%B0%EB%A6%AC.3%EC%9D%BC.S02E747.261214.1080p.WAVVE.WEB-DL.AAC2.0.H.264-VTVT_wm.mp4
 
+#EXTINF:-1 group-title="🐉한국예능🦆" tvg-logo="https://www.kdrama.pw/img/videos/200x285/48925.jpg", 261214 탐정들의 영업비밀
+#EXTVLCOPT:http-referrer=https://ckp.wiselife.blog/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
+https://bodaponi.b-cdn.net/%ED%83%90%EC%A0%95%EB%93%A4%EC%9D%98.%EC%98%81%EC%97%85%EB%B9%84%EB%B0%80.S01E141.261214.1080p.TVING.WEB-DL.AAC2.0.H.264_wm.mp4
+
+#EXTINF:-1 group-title="🐉한국예능🦆" tvg-logo="https://images.khan.co.kr/article/r/700xX/2025/12/14/news-p.v1.20251214.708a616b67b84f9b914435a5c327b093_P1.webp", 261214 말자쇼
+#EXTVLCOPT:http-referrer=https://ckp.wiselife.blog/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
+https://bodaponi.b-cdn.net/%EB%A7%90%EC%9E%90%EC%87%BC.S01E47.261214.1080p.WAVVE.WEB-DL.AAC2.0.H.264-VTVT_wm.mp4
+
+#EXTINF:-1 group-title="🐉한국예능🦆" tvg-logo="https://images.khan.co.kr/article/r/700xX/2026/10/06/news-p.v1.20261006.7df70ad134ba41a8889f263160752a6e_P1.webp", 261214 가요무대
+#EXTVLCOPT:http-referrer=https://ckp.wiselife.blog/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
+https://bodaponi.b-cdn.net/%EA%B0%80%EC%9A%94%EB%AC%B4%EB%8C%80.S01E1977.261214.1080p.WAVVE.WEB-DL.AAC2.0.H.264-VTVT_wm.mp4
+
+#EXTINF:-1 group-title="🐉한국예능🦆" tvg-logo="https://images.khan.co.kr/article/r/700xX/2026/04/20/news-p.v1.20260420.75f11076a98949579d810744a6441153_P1.webp", 261214 오은영 리포트 – 결혼 지옥
+#EXTVLCOPT:http-referrer=https://ckp.wiselife.blog/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
+https://bodaponi.b-cdn.net/%EC%98%A4%EC%9D%80%EC%98%81.%EB%A6%AC%ED%8F%AC%ED%8A%B8.%EA%B2%B0%ED%98%BC.%EC%A7%80%EC%98%A5.S01E195.261214.1080p.TVING.WEB-DL.AAC2.0.H.264_wm.mp4
+
+#EXTINF:-1 group-title="🐉한국예능🦆" tvg-logo="https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20231030/0130/P001392765.jpg/dims/resize/F_webp,480", 261214 벌거벗은 세계사
+#EXTVLCOPT:http-referrer=https://ckp.wiselife.blog/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
+https://bodaponi.b-cdn.net/%EB%B2%8C%EA%B1%B0%EB%B2%97%EC%9D%80.%EC%84%B8%EA%B3%84%EC%82%AC.S01E284.261214.1080p.TVING.WEB-DL.AAC2.0.H.264_wm.mp4
+
+#EXTINF:-1 group-title="🐉한국예능🦆" tvg-logo="https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20260105/0445/P001759951.jpg/dims/resize/F_webp,480", 261214 히든아이
+#EXTVLCOPT:http-referrer=https://ckp.wiselife.blog/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
+https://bodaponi.b-cdn.net/%ED%9E%88%EB%93%A0%EC%95%84%EC%9D%B4.S01E114.261214.1080p.TVING.WEB-DL.AAC2.0.H.264_wm.mp4
+
+#EXTINF:-1 group-title="🐉한국예능🦆" tvg-logo="https://img.mbn.co.kr/program/592/2025/10/31/176187322871.jpg", 261214 나는 자연인이다 
+#EXTVLCOPT:http-referrer=https://ckp.wiselife.blog/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
+https://bodaponi.b-cdn.net/%EB%82%98%EB%8A%94.%EC%9E%90%EC%97%B0%EC%9D%B8%EC%9D%B4%EB%8B%A4.S01E739.261214.1080p.TVING.WEB-DL.AAC2.0.H.264_wm.mp4
+
+#EXTINF:-1 group-title="🐉한국예능🦆" tvg-logo="https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20260220/0926/P000791342.jpg/dims/resize/F_webp,480", 261214 무엇이든 물어보살
+#EXTVLCOPT:http-referrer=https://ckp.wiselife.blog/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
+https://bodaponi.b-cdn.net/%EB%AC%B4%EC%97%87%EC%9D%B4%EB%93%A0.%EB%AC%BC%EC%96%B4%EB%B3%B4%EC%82%B4.S01E394.261214.1080p.TVING.WEB-DL.AAC2.0.H.264_wm.mp4
+
+#EXTINF:-1 group-title="🐉한국예능🦆" tvg-logo="https://image.tving.com/ntgs/contents/CTC/caip/CAIP0900/ko/20261019/0231/P001772025.jpg/dims/resize/F_webp,480", 261214 영자와 세리의 남겨서 뭐하게
+#EXTVLCOPT:http-referrer=https://ckp.wiselife.blog/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
+https://bodaponi.b-cdn.net/%EB%82%A8%EA%B2%A8%EC%84%9C.%EB%AD%90%ED%95%98%EA%B2%8C.S01E71.261214.1080p.TVING.WEB-DL.AAC2.0.H.264_wm.mp4
+
+#EXTINF:-1 group-title="🐉한국예능🦆" tvg-logo="https://img1.yna.co.kr/etc/inner/KR/2026/09/21/AKR20260921154200005_01_i_P4.jpg", 261214 원더픽
+#EXTVLCOPT:http-referrer=https://ckp.wiselife.blog/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.36
+https://bodaponi.b-cdn.net/%EC%9B%90%EB%8D%94%ED%94%BD.S01E13.261214.1080p.TVING.WEB-DL.AAC2.0.H.264_wm.mp4
 
 #EXTINF:-1 group-title="🐉한국예능🦆" tvg-logo="https://img2.sbs.co.kr/img/sbs_cms/WE/2024/12/09/ekT1733706673576.jpg", 261213  미운 우리 새끼
 #EXTVLCOPT:http-referrer=https://ckp.wiselife.blog/
@@ -5748,8 +5855,10 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=65
 
 
 
-
-
+#EXTINF:-1 group-title="🐉한국영화🦆" tvg-logo="https://static.olelive.com/upload/vod/20261215-1/77367d99c93ca29f2a15f5a7afb04e73.jpg", 최종면접 (2026)
+#EXTVLCOPT:http-referrer=https://ckp.wiselife.blog/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.4044.138 Safari/537.3
+https://cloud.yuntongclouds.com/ts6/20261214/ixTVEFwk/mp4/ixTVEFwk.mp4/master.m3u8
 
 #EXTINF:-1 group-title="🐉한국영화🦆" tvg-logo="https://image.cine21.com/resize/cine21/poster/2026/1002/60457_6abf1a31120dd[X280,400].jpg", 수능, 출제의 비밀 (2026)
 #EXTVLCOPT:http-referrer=https://ckp.wiselife.blog/
