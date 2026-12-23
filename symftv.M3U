@@ -5,13 +5,13 @@
 
 
 #EXTINF:-1 group-title="🐉한국방송🦆" tvg-logo="https://kenpark76.github.io/logo/KBS1.png",KBS 1
-https://backup.760515.xyz/playlist/KBS1-playlist.m3u8
+https://tving-live-o2-ktcdn.tving.com/o2/v1/01a0a8531d5c1eb80e791db1d96030/01a0a85320b41eb80e791db1d96033/vc1_stream3.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MTExMDc5fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=iM0MZfVhrniA0pZo4vpL98c0oJz87e8E7i-RN~SAgPevCFuRK~fe-rOh49SB0YRdjhPjHmJ3c4bQbxEcaRGJ9hIQZiodWXpI6yx5NyrL~NtTRPix0krmOZEEa9baUF~OZIHEMCrZxo6nphcToyHj17f96AAZj3dJYAoBSi4fTzeum~op3LNKZ2iGDX2hfXSjKHoRU9sU24ECxQ4~o4LBgxKF9WRGOXFNJu3NE6y3Jo8sNMHDJxJoQ-5ARJ2KprASq7D3Aat0ErY~5KmwI00mAVpyqFz8WzU4mmCzzKovSiwDsLhZfPOqSb1Ze0~WDIVOQnKM5Bf9a3-4lDvUMGneXw__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
 #EXTINF:-1 group-title="🐉한국방송🦆" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/KBS_2_logo.svg/512px-KBS_2_logo.svg.png",KBS 2
-https://backup.760515.xyz/playlist/KBS2-playlist.m3u8
+https://tving-live-o2-xcdn.tving.com/o2/v1/01a0a855bb341eb80e791db1d96034/01a0a855bea1153d78652fe2d08706/vc1_stream3.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTgxMTExMDUsInBhdGgiOiIvbzIifQ.s-jTv9fH0j8jg5x7WjNeuWvXD0NL3DbzBMOS2Ld_PXA
 #EXTINF:-1 group-title="🐉한국방송🦆" tvg-logo="https://kenpark76.github.io/logo/SBS.png", SBS
 https://stream1.knn.co.kr/hls/9ly4534y7dm2xfa123r2_tv/index.m3u8
 #EXTINF:-1 group-title="🐉한국방송🦆" tvg-logo="https://kenpark76.github.io/logo/MBC.png",MBC
-https://backup.760515.xyz/playlist/MBC-playlist.m3u8
+https://sogne-live.tving.com/v1/ssai/session/01a1e2a5712d153d78652f860f8247/o2/v1/019b07fc4c12153d7865286682f0d3/019b07fca9701eb80e79295b4c7664/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgwMjUwMzAsInJlcyI6Ii92MS8qIiwic2NjIjoiQ1NTRDAxMDAiLCJvc2MiOiJDU09EMDkwMCIsInZ4ciI6NzIwLCJkcm0iOmZhbHNlLCJ3bWkiOiIiLCJkbXQiOiJzdCIsIm1kbCI6IndpbmRvd3NfY2hyb21lXzE1OC4wLjAuMCIsImlzcCI6IkxHIFVwbHVzIiwic3Z0IjoibGl2ZSJ9.CDGKDjiI-ZoJejChlh-onmFfsr03hw49G-3jCTQq3_I&vc=1&ads.targeting=0&ads.is_privacy_info_agreement=0&ads.floor_price=7900&ads.is_kids_content=false&ads.profile_no=294222997&ads.program_code=P001779629&ads.channel_code=C00711&ads.asn=17853&ads.tier_group=non_tier&ads.grade_code=CPTG0100&ads.device_id=274da794-209d-4d49-a8fa-a26fd033d2a8&ads.gid=TG_01a2a2a0-16ca-7c3b-903b-a43a926b5aab&pf=chrome_2.21.17_hlsjs&sgn.xr=768&sgn.vc=1%2C3&sgn.osn=windows&sgn.osv=10&sgn.dvm=PC&sgn.brn=Chrome&sgn.brv=158.0.0.0&sgn.pln=Hls.js&sgn.plv=2.21.17&ads.product_id=www.tving.com
 #EXTINF:-1 group-title="🐉한국방송🦆" tvg-logo="https://kenpark76.github.io/logo/MBN.png",mbn
 https://backup.760515.xyz/playlist/MBN-playlist.m3u8
 #EXTINF:-1 tvg-id="TVChosun.kr" tvg-logo="https://i.imgur.com/62EwaCG.png" group-title="🐉한국방송🦆",TV Chosun
