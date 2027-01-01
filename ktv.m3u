@@ -4,9 +4,7 @@ https://tving-live-o2-xcdn.tving.com/o2/v1/01a0a8531d5c1eb80e791db1d96030/01a0a8
 #EXTINF:-1 group-title="🐉한국방송🦆" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/KBS_2_logo.svg/512px-KBS_2_logo.svg.png",KBS 2
 https://tving-live-o2-xcdn.tving.com/o2/v1/01a0a855bb341eb80e791db1d96034/01a0a855bea1153d78652fe2d08706/vc1_stream3.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTg4ODk5NjYsInBhdGgiOiIvbzIifQ.kbRos_pAzdWzI9KG7iNrKjNndzWiw41Ic28VYjHjCYM
 #EXTINF:-1 tvg-name="SBS" tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/SBS.png" group-title="🐉한국방송🦆",SBS
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36
-#EXTVLCOPT:http-cookie=wave_sbs_cookie
-http://43.164.132.11/kakaotv/get_channel.php?channel=sbs
+http://1.222.207.80:1935/live/cjbtv/chunklist_w1357270949.m3u8
 #EXTINF:-1 group-title="🐉한국방송🦆" tvg-logo="https://kenpark76.github.io/logo/MBC.png",MBC
 https://tving-live-o2-ktcdn.tving.com/v1/ssai/manifest/01a1e2a5712d153d78652f860f8247/a1937c8d86127fed8265e53eadee0229/o2/v1/019b07fc4c12153d7865286682f0d3/019b07fca9701eb80e79295b4c7664/dmMxX3N0cmVhbTMubTN1OA==/vc1_stream3.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLWt0Y2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4ODg5OTgyfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=kSEHYIC-1vQ5fFTHJiWAEZbXGOtNHQXEVFKry98eRGE9Lt5qxdPb6NVr9ypmp1avD85fvhy4uWUi2-V4VrhdY2nnPWVOwpq2sCT8lEEzjoM2VWJsCnxoU6Fd986Mh~R7OlBU7BmhL5UjlrNlKG9~4wDFUvUqgCVUD5Lk2BNXFh6Q84fspiN7BcOE03oYRhZUs9nJoHmkIgEOmsdT33UYITDQ2xC-C6Q5xLkBPqm8SCttkN2CX7-mdFV9eoo~Of3hlYLxYoVbQ330POHZjDmuRsuLcVIIOekYoYiEHjuvO7qSItV2qbUZiwmGB5te46~Jqb3BWmyUnNYjihjqLRAamw__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA
 #EXTINF:-1 group-title="🐉한국방송🦆" tvg-logo="https://kenpark76.github.io/logo/MBN.png",mbn
